@@ -1,1 +1,23 @@
+function openApp(app){
 
+let window = document.getElementById("window")
+let content = document.getElementById("content")
+let title = document.getElementById("title")
+
+window.classList.remove("hidden")
+
+if(app === "notepad"){
+title.innerText = "Notepad"
+content.innerHTML = "<textarea style='width:100%;height:200px'></textarea>"
+}
+
+if(app === "about"){
+title.innerText = "About"
+content.innerHTML = "Welcome to my Web OS!"
+}
+
+}
+
+function closeApp(){
+document.getElementById("window").classList.add("hidden")
+}
