@@ -1,1 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Web OS</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+
+<div id="desktop">
+
+<div class="icon" onclick="openApp('notepad')">
+📄 Notepad
+</div>
+
+<div class="icon" onclick="openApp('about')">
+💻 About
+</div>
+
+</div>
+
+<div id="window" class="hidden">
+<div id="titlebar">
+<span id="title">App</span>
+<button onclick="closeApp()">X</button>
+</div>
+
+<div id="content"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
